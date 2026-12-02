@@ -15,7 +15,7 @@
 <p>You have three lives, one hit kills, and a short blinking invulnerability after each respawn. A full run takes about eight minutes, if you can survive it.</p>
 
 <h3>Levels</h3>
-<p>Each level scrolls for about a minute and a half over its own landscape, then ends in a big boss fight with a health bar and two attack phases.</p>
+<p>Each level scrolls for about a minute and a half over its own landscape, then ends in a big boss fight with a health bar and two attack phases. Beat the boss and you bring your fighter down onto your own carrier, to a short victory fanfare, before the next level.</p>
 <ul>
   <li><strong>Level 1: Open Ocean.</strong> Tropical islands with rolling surf and drifting clouds, ending with the four-engine bomber <em>Thunder</em>.</li>
   <li><strong>Level 2: Jungle Coast.</strong> A jungle shore with rivers, a village and an enemy airstrip, ending with the armoured airship <em>Leviathan</em>.</li>
@@ -41,7 +41,7 @@
   <li>Sound effects for explosions, medal pickups, boss hits and a big blast when a boss goes down, mixed in with the music</li>
   <li>Pause at any time, and an option to play with sound effects only</li>
   <li>Runs on a stock PAL C64 at 1 MHz</li>
-  <li>Loads as a single compressed 95-block file, or boots instantly from the cartridge image</li>
+  <li>Loads as a single compressed 101-block file, or boots instantly from the cartridge image</li>
 </ul>
 
 <h3>Controls</h3>
@@ -66,6 +66,13 @@
 <pre>LOAD"NOT 1942 DX T",8,1
 RUN</pre>
 
+<h3>Ultimate version</h3>
+<p>A third version is the turbo version plus a <strong>real-time 3D title</strong>, for very fast machines such as the <strong>C64 Ultimate / Ultimate 64</strong> at its top CPU speed. "NOT 1942 DX" becomes solid extruded letters, swinging in perspective and redrawn every frame, with the title's air show flying over it.</p>
+<p>At start-up the game draws one test frame and times it: if the machine is fast enough the 3D title switches on, otherwise you get the normal title, so it's safe on slower machines. Everything after the title is the turbo version, so it needs a CPU at 2x or more.</p>
+<p>The Ultimate files are <code>not1942dx-ultimate.d64</code>, <code>.prg</code> and <code>.crt</code>. Load the disk with:</p>
+<pre>LOAD"NOT 1942 DX U",8,1
+RUN</pre>
+
 <h3>How to play</h3>
 <p>Download the disk image (<code>.d64</code>) and load it on a real C64 or in an emulator such as VICE:</p>
 <pre>LOAD"NOT 1942 DX",8,1
@@ -74,3 +81,5 @@ RUN</pre>
 <p>The <code>.prg</code> file is the same game, for emulators that start a program file directly.</p>
 <p>The <code>.crt</code> file is a cartridge image (Magic Desk type): attach it in your emulator, or flash it to a cartridge, and the game starts at power-on with no loading.</p>
 <p>Needs a PAL machine, or an emulator set to PAL; NTSC isn't supported.</p>
+
+<p>The source code is on <a href="https://github.com/jaydarkseed757/NOT1942DX">GitHub</a>.</p>
